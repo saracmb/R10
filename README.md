@@ -7,12 +7,12 @@ F1 muro cortina (1:200), B1 baños (1:50), P.P1 pavimentos, I.E1 iluminación e 
 
 ## Ver el modelo
 
-Abre `index.html` en Safari o Chrome. Es un único archivo autónomo que funciona sin conexión.
+Abre `index.html` (portada con el menú: Plantas · Vista 3D · Renders). El modelo 3D está en `modelo3d.html`, un único archivo autónomo que funciona sin conexión.
 
 ### Publicarlo con GitHub Pages (necesario para el giroscopio del iPad)
 
 1. Crea un repositorio nuevo en GitHub, por ejemplo `r10-3d`.
-2. Sube el contenido de esta carpeta: `index.html`, `README.md`, `.nojekyll` y la carpeta `fuente/`.
+2. Sube el contenido de esta carpeta: `index.html`, `modelo3d.html`, `plantas.html`, `renders.html`, `README.md`, `.nojekyll` y las carpetas `assets/`, `planos/`, `renders/` y `fuente/`.
    Puedes hacerlo arrastrando los archivos en *Add file → Upload files*.
 3. Ve a *Settings → Pages*. En *Source* elige *Deploy from a branch*, rama `main` y carpeta `/ (root)`, y guarda.
 4. Al cabo de un minuto el modelo estará en `https://<tu-usuario>.github.io/r10-3d/`.
